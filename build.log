@@ -1,0 +1,30 @@
+index.html: 552126 bytes
+assets referenced: 171
+downloaded 171 / 171, missing=0
+ 26M	/Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/www
+icon saved: /Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png (1024, 1024) 49283 font: /System/Library/Fonts/Hiragino Sans GB.ttc
+-rw-r--r--  1 runner  staff  49283 Dec 26 01:35 /Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png
+SDK: /Applications/Xcode_16.4.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS18.5.sdk
+compiled:
+-rwxr-xr-x  1 runner  staff  242072 Dec 26 01:36 /Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/build/TripBook.app/TripBook
+/* com.apple.actool.compilation-results */
+/Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/build/TripBook.app/AppIcon60x60@2x.png
+/Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/build/TripBook.app/AppIcon76x76@2x~ipad.png
+/Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/build/TripBook.app/Assets.car
+/Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/build/assetcatalog_info.plist
+
+total 816
+drwxr-xr-x  9 runner  staff     288 Dec 26 01:36 .
+drwxr-xr-x  4 runner  staff     128 Dec 26 01:36 ..
+-rw-r--r--  1 runner  staff   11451 Dec 26 01:36 AppIcon60x60@2x.png
+-rw-r--r--  1 runner  staff   15667 Dec 26 01:36 AppIcon76x76@2x~ipad.png
+-rw-r--r--  1 runner  staff  131151 Dec 26 01:36 Assets.car
+-rw-r--r--  1 runner  staff    2962 Dec 26 01:36 Info.plist
+-rw-r--r--  1 runner  staff       8 Dec 26 01:36 PkgInfo
+-rwxr-xr-x  1 runner  staff  242072 Dec 26 01:36 TripBook
+drwxr-xr-x  5 runner  staff     160 Dec 26 01:36 www
+/Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/build/TripBook.app: valid on disk
+/Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/build/TripBook.app: satisfies its Designated Requirement
+=== IPA ===
+-rw-r--r--  1 runner  staff  26230312 Dec 26 01:36 /Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/dist/TripBook-unsigned.ipa
+18bf94f929ea445e43d77cded222e23166986a34868c84fa295b552ab18dee29  /Users/runner/work/russia-tripbook-ios/russia-tripbook-ios/dist/TripBook-unsigned.ipa

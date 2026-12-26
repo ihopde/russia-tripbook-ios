@@ -1,0 +1,46 @@
+name: ios-build
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ios-artifacts
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: macos-15
+    timeout-minutes: 40
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Toolchain info
+        run: |
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
+          python3 --version
+
+      - name: Install Pillow (for app icon)
+        run: python3 -m pip install --quiet --break-system-packages pillow || python3 -m pip install --quiet pillow
+
+      - name: Fetch web assets
+        run: |
+          set -o pipefail
+          bash scripts/fetch_www.sh 2>&1 | tee build.log
+
+      - name: Build unsigned IPA
+        run: |
+          set -o pipefail
+          bash scripts/build_ios.sh 2>&1 | tee -a build.log
+
+      - name: Publish artifacts to branch
+        if: always()
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: bash scripts/publish.sh
